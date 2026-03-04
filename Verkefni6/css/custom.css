@@ -1,0 +1,424 @@
+.topnav {
+  position: relative;
+  background: white;
+  padding: 1rem;
+  z-index: 10;
+}
+
+.logo h5 {
+  margin: 0;
+}
+
+#toggle {
+  display: none;
+}
+
+.menu-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 1.5rem;
+  border: 1px solid #e5533d;
+  color: #e5533d;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.topmenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  text-align: center;
+
+  transform: translateY(-120%);
+  transition: transform 0.4s ease;
+
+  padding: 2rem 0;
+}
+
+#toggle:checked ~ .topmenu {
+  transform: translateY(0);
+}
+
+.topmenu a {
+  display: block;
+  color: #e5533d;
+  font-size: 1.1rem;
+  padding: 0.75rem 0;
+  text-decoration: none;
+}
+
+.topmenu a:hover {
+  text-decoration: underline;
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.dots span {
+  width: 10px;
+  height: 10px;
+  border: 1px solid #e5533d;
+  border-radius: 50%;
+}
+
+.card,
+aside,
+article {
+  background-color: #0f1623;
+  color: #e5e7eb;
+  border: 1px solid #1f2937;
+}
+
+aside.card {
+  background-color: #0f1623;
+}
+
+details summary {
+  background-color: #0b1220;
+  color: #e5e7eb;
+  border: 1px solid #1f2937;
+}
+
+details[open] summary {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+details p {
+  background-color: #0859ef;
+  padding: 1rem;
+  border: 1px solid #370037;
+  border-top: none;
+  border-radius: 0 0 6px 6px;
+}
+
+input[type="search"] {
+  background-color: #0b1220;
+  color: #e5e7eb;
+  border: 1px solid #1f2937;
+}
+
+input::placeholder {
+  color: #9ca3af;
+}
+
+button {
+  background-color: #c0268d;
+  border: none;
+}
+
+button:hover {
+  background-color: #db2777;
+}
+
+button {
+  width: 200px;
+  height: 60px;
+}
+
+
+h2, h3 {
+  color: #f9fafb;
+}
+
+.stats strong {
+  color: #f9fafb;
+}
+
+body {
+  background-color: #0f1218;
+  color: #e5e7eb;
+}
+
+
+
+main,
+section,
+article,
+aside,
+header,
+footer {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+article,
+aside {
+  background-color: #141824 !important;
+  border: 1px solid #2a2f3a;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+table {
+  background-color: #141824;
+  color: #e5e7eb;
+  border-color: #2a2f3a;
+}
+
+th,
+td {
+  border-color: #2a2f3a;
+}
+
+
+input,
+textarea,
+select {
+  background-color: #0f1218;
+  color: #e5e7eb;
+  border-color: #2a2f3a;
+}
+
+
+button,
+[type="submit"] {
+  background-color: #c0268d;
+  border-color: #c0268d;
+  color: white;
+}
+
+button.secondary {
+  background-color: #1f2430;
+  border-color: #2a2f3a;
+}
+
+
+.container {
+  background: transparent;
+}
+
+
+/* ======================
+   NAV BASE
+====================== */
+
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #141824;
+  border-bottom: 1px solid #2a2f3a;
+  padding: 0.75rem 1rem;
+  z-index: 1000;
+}
+
+.nav-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Links */
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  display: block;
+}
+
+/* ======================
+   MOBILE (20em–48em)
+====================== */
+
+.menu-toggle {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+/* Hidden by default */
+.nav-links {
+  display: none;
+  flex-direction: column;
+}
+
+/* Show menu when active */
+.nav-links.active {
+  display: flex;
+}
+
+/* ======================
+   DESKTOP (≥48em)
+====================== */
+
+@media (min-width: 48em) {
+  .menu-toggle {
+    display: none;
+  }
+
+  .nav-links {
+    display: flex;
+    justify-content: center;
+  }
+
+  .nav-links li {
+    margin: 0 0.5rem;
+  }
+
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-content h1 {
+  animation: slideDown 0.8s ease-out;
+  justify-content: center;
+}
+
+.hero-content p {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  color: var(--text-secondary);
+  justify-content: center;
+  animation: slideUp 0.8s ease-out 0.2s both;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  animation: slideUp 0.8s ease-out 0.4s both;
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(30px);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* sliding text banner */
+@keyframes moveRight {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(100vw);
+  }
+}
+
+.top-banner {
+  width: 100%;
+  overflow: hidden;           
+  background-color: #0000005d;
+  color: #000000;
+  padding: 0.5rem 0;
+  text-align: left;
+  position: relative;
+}
+
+.top-banner .slide-right {
+  display: inline-block;
+  white-space: nowrap;
+  color: #ffee00;
+  animation: moveRight 10s linear infinite;
+}
+
+
+header {
+  position: relative;
+}
+
+.hero-logo {
+  position: absolute;
+  top: 100%;
+  left: 1;                 /* anchor to right edge */
+  transform: translateY(-50%);
+  max-width: 200px;         /* keep it from overflowing */
+  height: 100px;
+}
+
+
+/* responsive tweaks */
+@media (min-width: 240px) {
+  .hero-logo {
+    max-width: 120px;
+    top: 15%;
+    right: 5px;
+  }
+}
+@media (min-width: 480px) {
+  .hero-logo {
+    max-width: 120px;
+    top: 25%;
+    right: 5px;
+  }
+}
+@media (min-width: 768px) {
+  .hero-logo {
+    max-width: 160px;
+    top: 40%;
+    right: 5px;
+  }
+}
+@media (min-width: 1200px) {
+  .hero-logo {
+    max-width: 220px;
+    top: 45%;
+    right: 5px;
+  }
+}
+
+.grid article,
+.grid aside {
+  display: flex;
+  flex-direction: column;
+}
+
+.grid img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 0.5rem;
+}

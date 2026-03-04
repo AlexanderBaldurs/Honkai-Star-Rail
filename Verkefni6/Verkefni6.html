@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verkefni-2</title>
+
+  <!-- Pico CSS -->
+  <link rel="stylesheet" href="css/pico.fuchsia.css">
+  <!-- Your custom CSS (contains dropdown + transitions) -->
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+
+<body>
+  <!-- animated banner text at top of site -->
+  <div class="top-banner" style="position: sticky; top: 0; z-index: 1000;">
+    <p class="slide-right">Version 4.0 is out right now!</p>
+  </div>
+
+<!-- ================= NAVIGATION ================= -->
+<nav class="container topnav">
+
+  <div class="logo">
+    <h5>Verkefni 2</h5>
+  </div>
+
+  <!-- Toggle checkbox for dropdown -->
+  <input type="checkbox" id="toggle">
+  <label for="toggle">≡</label>
+
+  <div class="topmenu">
+    <section class="links">
+      <a href="https://picocss.com/docs/nav">Pico Nav</a>
+      <a href="https://picocss.com/docs/form">Pico Form</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Products</a>
+    </section>
+
+    <section class="searchLogin">
+      <input
+        type="search"
+        name="search"
+        placeholder="search"
+        aria-label="search"
+      />
+
+      <section class="socialbutts">
+        <a href="#">T</a>
+        <a href="#">Á</a>
+        <a href="#">K</a>
+        <a href="#">N</a>
+      </section>
+
+      <!-- Login button opens modal -->
+      <button
+        data-target="modal-example"
+        onclick="toggleModal(event)"
+        class="primary">
+        Login
+      </button>
+    </section>
+  </div>
+</nav>
+
+<!-- ================= HEADER ================= -->
+<header>
+   <div class="hero-content">
+    <h1>Welcome to Honkai: Star Rail</h1>
+    <p>Experience the ultimate action RPG. Explore dozens worlds and join millions of players.</p>
+    <div class="hero-buttons">
+      <button class="primary large">Play Now</button>
+  <picture>
+    <!-- make sure the image really has the class -->
+    <img src="Myndir/aLogo.svg" alt="aLogo" class="hero-logo">
+  </picture>
+</header>
+
+  <!-- ================= TEXT SECTION ================= -->
+<section class="container user-text">
+  <h2>About Honkai: Star Rail </h2>
+  <p>Embark on an epic space odyssey in Honkai: Star Rail, a free-to-play turn-based tactical RPG. Join the Nameless crew aboard the Astral Express and journey across diverse worlds to uncover the mysteries of the Honkai and save civilizations from destruction. With stunning visuals, strategic turn-based combat, and a compelling narrative, collect powerful characters and experience an adventure unlike any other. Whether you're new to gaming or a seasoned adventurer, Star Rail offers engaging gameplay that respects your time while delivering unforgettable moments.</p>
+  <p rows="6" cols="60" placeholder="Skrifaðu textann þinn hér..."></p>
+</section>
+
+<!-- ================= MAIN ================= -->
+<main class="container">
+
+  <!-- GRID CONTENT -->
+   <h1>Featured Characters</h1>
+  <section class="grid">
+    <article>
+      <img src="Myndir/Character_Cipher_Splash_Art.webp" alt="Fyrsti hluti mynd">
+      <h2>Cipher</h2>
+      <p>A mysterious and calculating schemer who moves through the shadows, always ten steps ahead of everyone else.</p>
+    </article>
+
+    <article>
+      <img src="Myndir/Character_Yunli_Splash_Art.webp" alt="Annar hluti mynd">
+      <h2>Yunli</h2>
+      <p>A spirited young swordmaster with a playful edge, driven by both fierce determination and a desire to prove her strength.</p>
+    </article>
+
+    <article>
+      <img src="Myndir/Character_Sunday_Splash_Art.webp" alt="Þriðji hluti mynd">
+      <h2>Sunday</h2>
+      <p>A charismatic and idealistic leader whose gentle demeanor masks a deeply complex vision of order and salvation.</p>
+    </article>
+
+    <aside>
+      <img src="Myndir/Character_Feixiao_Splash_Art.webp" alt="Hliðardálkur mynd">
+      <h2>Feixiao</h2>
+      <p>A composed and razor-sharp general whose calm confidence hides a relentless will to protect her people at any cost.</p>
+    </aside>
+  </section>
+
+
+  <!-- ================= TEXT SECTION ================= -->
+<section class="container user-text">
+  <h2>About HoYoverse</h2>
+  <p>HoYoverse is a world-class game development company dedicated to creating immersive experiences that captivate players globally. Founded with a mission to deliver high-quality entertainment, HoYoverse develops engaging games across multiple genres and platforms. Our commitment to innovation, artistic excellence, and player satisfaction has earned us millions of dedicated fans worldwide. From turn-based RPGs to open-world adventures, HoYoverse continues to push the boundaries of gaming excellence and redefine what's possible in interactive entertainment.</p>
+  <p rows="6" cols="60" placeholder="Skrifaðu textann þinn hér..."></p>
+</section>
+
+  <!-- ================= ACCORDION / DETAILS ================= -->
+  <h2>News</h2>
+
+  <details>
+    <summary>Version 4.0 - New World Unlocked</summary>
+   <p>New world Planarcadia has been added! Explore the new world and discover new characters and challenges.</p>
+  </details>
+
+  <details>
+    <summary>Version 4.0 Characters</summary>
+   <p>The update adds two 5-star characters, Yao Guang and Sparxie, bonuses like free warps and a Ruan Mei outfit, and expanded minigames and events for players to dive into.</p>
+  </details>
+
+    <details>
+    <summary>Honkai: Star Rail and Fortnite collab</summary>
+    <p>Honkai: Star Rail crosses over with Fortnite in a new collaboration event where players can unlock a free Stellaron Hunter Blade skin by engaging with specific HSR items and promotions.</p>
+  </details>
+
+
+  <!-- ================= TABLE ================= -->
+  <h2>Honkai: Star Rail Worlds</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Worlds</th>
+        <th>Version Release</th>
+        <th>Characters</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Jarilo-VI</td><td>Version 1.0</td><td>10-12</td></tr>
+      <tr><td>Xianzhou: Lufou</td><td>Version 1.0</td><td>20+</td></tr>
+      <tr><td>Penacony</td><td>Version 2.0</td><td>10-12</td></tr>
+      <tr><td>Amphoreus</td><td>Version 3.0</td><td>13</td></tr>
+       <tr><td>Planarcadia</td><td>Version 4.0</td><td>1 (More coming soon)</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ================= FORM ================= -->
+  <section>
+    <h2>Sendu okkur skilaboð</h2>
+
+    <form class="grid">
+      <label>
+        Nafn
+        <input type="text" required>
+      </label>
+
+      <label>
+        Email
+        <input type="email" required>
+      </label>
+
+      <label>
+        Aldur
+        <input type="number" min="0" max="120" required>
+      </label>
+
+      <fieldset>
+        <legend>Kyn</legend>
+        <label><input type="radio" name="gender" required> Kona</label>
+        <label><input type="radio" name="gender"> Karl</label>
+        <label><input type="radio" name="gender"> Annað</label>
+      </fieldset>
+
+      <label class="full">
+        Athugasemd
+        <textarea rows="5"></textarea>
+      </label>
+
+      <button type="submit">Senda</button>
+    </form>
+  </section>
+</main>
+
+
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <hr>
+  <section class="container">
+    <h5>Efni í neðanmálsgrein</h5>
+
+    <!-- Attribute selectors example -->
+    <ul>
+      <li><a href="skjal.pdf">PDF skjal</a></li>
+      <li><a href="mynd.jpg">Mynd</a></li>
+      <li><a href="hljod.mp3">Hljóð</a></li>
+    </ul>
+  </section>
+</footer>
+
+<!-- ================= MODAL ================= -->
+<dialog id="modal-example">
+  <article>
+    <header>
+      <button
+        aria-label="Close"
+        data-target="modal-example"
+        onclick="toggleModal(event)">
+      </button>
+      <h3>Innskráning</h3>
+    </header>
+
+    <form action="" method="get">
+      <label>
+        Nafn
+        <input type="text" required>
+      </label>
+
+      <label>
+        Lykilorð
+        <input type="password" required>
+      </label>
+
+      <button type="submit">Innskrá</button>
+    </form>
+  </article>
+</dialog>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+  function toggleModal(event) {
+    event.preventDefault();
+    const modal = document.getElementById("modal-example");
+    modal.open ? modal.close() : modal.showModal();
+  }
+</script>
+
+</body>
+</html>
